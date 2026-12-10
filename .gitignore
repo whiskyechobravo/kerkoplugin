@@ -50,4 +50,5 @@ coverage.xml
 
 # Secrets and host-specific files.
 .env
+.envrc
 .flaskenv
