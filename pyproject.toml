@@ -1,6 +1,7 @@
 [project]
 name = "KerkoPlugin"
 description = "A sample plugin for Kerko"
+version = "0.0"
 authors = [
     {name = "David Lesieur", email="kerko@whiskyechobravo.com"},
 ]
@@ -20,7 +21,6 @@ classifiers = [
     "Programming Language :: Python :: 3.15",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-dynamic = ["version"]
 requires-python = ">= 3.11"
 dependencies = [
     "Babel >= 2.14.0",
@@ -47,8 +47,7 @@ sample_plugin = "kerkoplugin:sample_plugin"
 
 [build-system]
 requires = [
-    "hatchling>=1.26.1",
-    "hatch-vcs",
+    "hatchling >= 1.26.1",
     "Babel >= 2.14.0",
 ]
 build-backend = "hatchling.build"
@@ -60,9 +59,6 @@ artifacts = [
 exclude = [
     ".git-blame-ignore-revs",
 ]
-
-[tool.hatch.version]
-source = "vcs"
 
 [tool.ruff]
 line-length = 100
