@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.4.0alpha1 (2026-12-11)
 
 - Tag support for Python 3.15.
 - Remove vcs-based build versioning.
